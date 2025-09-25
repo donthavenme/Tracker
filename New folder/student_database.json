@@ -1,0 +1,32 @@
+{
+  "students": [
+    {
+      "student_id": "STU001",
+      "name": "John Doe",
+      "section": "Grade 10-A",
+      "face_encoding": null,
+      "registered_date": "2024-01-01T00:00:00"
+    },
+    {
+      "student_id": "STU002",
+      "name": "Jane Smith",
+      "section": "Grade 10-B",
+      "face_encoding": null,
+      "registered_date": "2024-01-01T00:00:00"
+    },
+    {
+      "student_id": "STU003",
+      "name": "Mike Johnson",
+      "section": "Grade 11-A",
+      "face_encoding": null,
+      "registered_date": "2024-01-01T00:00:00"
+    },
+    {
+      "student_id": "STU004",
+      "name": "Sarah Wilson",
+      "section": "Grade 11-B",
+      "face_encoding": null,
+      "registered_date": "2024-01-01T00:00:00"
+    }
+  ]
+}

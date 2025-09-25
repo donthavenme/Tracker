@@ -1,0 +1,127 @@
+{
+  "total_violations": 12,
+  "total_persons_tracked": 1,
+  "person_summary": {
+    "3": {
+      "total_violations": 10,
+      "first_seen": "2025-09-21T20:02:05.184703",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:01.641840",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_200201.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:03.647554",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_200203.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:05.651299",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200205.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:07.742774",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200207.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:09.754811",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200209.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:11.784687",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200211.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:13.833620",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200213.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:15.864681",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200215.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:17.877367",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200217.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:19.881612",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200219.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:21.883899",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200221.jpg"
+    },
+    {
+      "person_id": 3,
+      "student_id": "Unknown_3",
+      "student_name": "Unknown Student 3",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:02:23.894885",
+      "frame_saved": true,
+      "filename": "violation_Unknown_3_Unknown_Student_3_20250921_200223.jpg"
+    }
+  ],
+  "generated_at": "2025-09-21T20:02:24.283977",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": false
+  }
+}

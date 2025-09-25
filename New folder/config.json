@@ -1,0 +1,20 @@
+{
+  "detection_sensitivity": 0.3,
+  "violation_cooldown": 2.0,
+  "hair_color": "black",
+  "show_debug_info": true,
+  "show_landmarks": true,
+  "show_hair_mask": false,
+  "show_bounding_boxes": true,
+  "save_violation_images": true,
+  "auto_save_reports": true,
+  "start_fullscreen": false,
+  "default_window_size": [1280, 720],
+  "database": {
+    "host": "localhost",
+    "user": "root",
+    "password": "",
+    "database": "hair_tracking_db",
+    "port": 3306
+  }
+}

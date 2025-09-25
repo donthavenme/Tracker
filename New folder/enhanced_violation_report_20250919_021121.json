@@ -1,0 +1,133 @@
+{
+  "total_violations": 19,
+  "total_persons_tracked": 1,
+  "person_summary": {
+    "5": {
+      "total_violations": 3,
+      "first_seen": "2025-09-19T02:11:15.507434",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:40.492917",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021040.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:42.499443",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021042.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:44.609127",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021044.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:46.615003",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021046.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:48.658010",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021048.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:50.660368",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021050.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:10:52.673645",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021052.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:10:54.674452",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021054.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:10:56.676620",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021056.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:10:58.678601",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021058.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:11:00.686996",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021100.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:11:02.695192",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021102.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-19T02:11:04.716024",
+      "frame_saved": true,
+      "filename": "violation_person2_20250919_021104.jpg"
+    },
+    {
+      "person_id": 4,
+      "timestamp": "2025-09-19T02:11:09.189220",
+      "frame_saved": true,
+      "filename": "violation_person4_20250919_021109.jpg"
+    },
+    {
+      "person_id": 4,
+      "timestamp": "2025-09-19T02:11:11.212201",
+      "frame_saved": true,
+      "filename": "violation_person4_20250919_021111.jpg"
+    },
+    {
+      "person_id": 4,
+      "timestamp": "2025-09-19T02:11:13.226355",
+      "frame_saved": true,
+      "filename": "violation_person4_20250919_021113.jpg"
+    },
+    {
+      "person_id": 5,
+      "timestamp": "2025-09-19T02:11:15.509435",
+      "frame_saved": true,
+      "filename": "violation_person5_20250919_021115.jpg"
+    },
+    {
+      "person_id": 5,
+      "timestamp": "2025-09-19T02:11:17.540327",
+      "frame_saved": true,
+      "filename": "violation_person5_20250919_021117.jpg"
+    },
+    {
+      "person_id": 5,
+      "timestamp": "2025-09-19T02:11:19.549754",
+      "frame_saved": true,
+      "filename": "violation_person5_20250919_021119.jpg"
+    }
+  ],
+  "generated_at": "2025-09-19T02:11:21.040016",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": true
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "total_violations": 17,
+  "total_persons_tracked": 1,
+  "person_summary": {
+    "1": {
+      "total_violations": 17,
+      "first_seen": "2025-09-21T20:30:28.875869",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:29.406194",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203029.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:31.439266",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203031.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:33.538583",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203033.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:35.598834",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203035.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:37.616473",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203037.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:39.641722",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203039.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:41.684775",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203041.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:43.812473",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203043.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:45.827085",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203045.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:47.867699",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203047.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:49.890317",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203049.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:52.858164",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203052.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:54.873976",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203054.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:56.917710",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203056.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:30:58.921340",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203058.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:31:00.991639",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203100.jpg"
+    },
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-21T20:31:03.045878",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250921_203103.jpg"
+    }
+  ],
+  "generated_at": "2025-09-21T20:31:05.584672",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": false
+  }
+}

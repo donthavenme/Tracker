@@ -1,0 +1,78 @@
+{
+  "total_violations": 6,
+  "total_persons_tracked": 2,
+  "person_summary": {
+    "4": {
+      "total_violations": 1,
+      "first_seen": "2025-09-25T16:05:13.192609",
+      "total_violation_time": 0
+    },
+    "5": {
+      "total_violations": 0,
+      "first_seen": "2025-09-25T16:05:13.588070",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-25T16:04:36.337925",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250925_160436.jpg"
+    },
+    {
+      "person_id": 2,
+      "student_id": "Unknown_2",
+      "student_name": "Unknown Student 2",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-25T16:05:05.674078",
+      "frame_saved": true,
+      "filename": "violation_Unknown_2_Unknown_Student_2_20250925_160505.jpg"
+    },
+    {
+      "person_id": 2,
+      "student_id": "Unknown_2",
+      "student_name": "Unknown Student 2",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-25T16:05:07.687183",
+      "frame_saved": true,
+      "filename": "violation_Unknown_2_Unknown_Student_2_20250925_160507.jpg"
+    },
+    {
+      "person_id": 2,
+      "student_id": "Unknown_2",
+      "student_name": "Unknown Student 2",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-25T16:05:09.717820",
+      "frame_saved": true,
+      "filename": "violation_Unknown_2_Unknown_Student_2_20250925_160509.jpg"
+    },
+    {
+      "person_id": 2,
+      "student_id": "Unknown_2",
+      "student_name": "Unknown Student 2",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-25T16:05:11.718268",
+      "frame_saved": true,
+      "filename": "violation_Unknown_2_Unknown_Student_2_20250925_160511.jpg"
+    },
+    {
+      "person_id": 4,
+      "student_id": "Unknown_4",
+      "student_name": "Unknown Student 4",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-25T16:05:13.785005",
+      "frame_saved": true,
+      "filename": "violation_Unknown_4_Unknown_Student_4_20250925_160513.jpg"
+    }
+  ],
+  "generated_at": "2025-09-25T16:05:15.469041",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": false
+  }
+}

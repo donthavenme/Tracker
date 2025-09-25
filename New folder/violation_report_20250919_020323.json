@@ -1,0 +1,11 @@
+{
+  "total_violations": 1,
+  "violations": [
+    {
+      "timestamp": "2025-09-19T02:02:54.092162",
+      "frame_saved": true,
+      "filename": "violation_20250919_020254.jpg"
+    }
+  ],
+  "generated_at": "2025-09-19T02:03:23.547711"
+}

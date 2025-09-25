@@ -1,0 +1,31 @@
+{
+  "total_violations": 2,
+  "total_persons_tracked": 1,
+  "person_summary": {
+    "1": {
+      "total_violations": 2,
+      "first_seen": "2025-09-19T02:10:15.425827",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:16.228511",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021016.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-19T02:10:18.281358",
+      "frame_saved": true,
+      "filename": "violation_person1_20250919_021018.jpg"
+    }
+  ],
+  "generated_at": "2025-09-19T02:10:19.613673",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": true
+  }
+}

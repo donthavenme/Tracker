@@ -1,0 +1,54 @@
+{
+  "total_violations": 5,
+  "total_persons_tracked": 1,
+  "person_summary": {
+    "1": {
+      "total_violations": 4,
+      "first_seen": "2025-09-25T16:09:18.338289",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-25T16:09:18.384719",
+      "confidence": 1.3,
+      "frame": null,
+      "frame_path": "violations/violation_1_20250925_160918.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-25T16:09:20.419418",
+      "confidence": 1.3,
+      "frame": null,
+      "frame_path": "violations/violation_1_20250925_160920.jpg"
+    },
+    {
+      "person_id": 2,
+      "timestamp": "2025-09-25T16:09:20.867905",
+      "confidence": 1.3,
+      "frame": null,
+      "frame_path": "violations/violation_2_20250925_160920.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-25T16:09:22.420550",
+      "confidence": 1.3,
+      "frame": null,
+      "frame_path": "violations/violation_1_20250925_160922.jpg"
+    },
+    {
+      "person_id": 1,
+      "timestamp": "2025-09-25T16:09:24.437629",
+      "confidence": 1.3,
+      "frame": null,
+      "frame_path": "violations/violation_1_20250925_160924.jpg"
+    }
+  ],
+  "generated_at": "2025-09-25T16:09:26.295347",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": false
+  }
+}

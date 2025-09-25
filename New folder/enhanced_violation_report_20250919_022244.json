@@ -1,0 +1,28 @@
+{
+  "total_violations": 1,
+  "total_persons_tracked": 1,
+  "person_summary": {
+    "1": {
+      "total_violations": 1,
+      "first_seen": "2025-09-19T02:22:43.239533",
+      "total_violation_time": 0
+    }
+  },
+  "violations": [
+    {
+      "person_id": 1,
+      "student_id": "Unknown_1",
+      "student_name": "Unknown Student 1",
+      "student_section": "Unknown Section",
+      "timestamp": "2025-09-19T02:22:43.273489",
+      "frame_saved": true,
+      "filename": "violation_Unknown_1_Unknown_Student_1_20250919_022243.jpg"
+    }
+  ],
+  "generated_at": "2025-09-19T02:22:44.958940",
+  "system_info": {
+    "detection_sensitivity": 0.3,
+    "violation_cooldown": 2.0,
+    "is_calibrated": true
+  }
+}
